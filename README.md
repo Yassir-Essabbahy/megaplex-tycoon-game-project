@@ -1,1 +1,5 @@
-"# Megaplex_Tycoon_Game" 
+# Megaplex Tycoon
+
+Unity tycoon game project.
+
+- Contains source assets, packages and project settings.
